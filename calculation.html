@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+  </head>
+  <body>
+    <div>
+      <h4>This is calculation</h4>
+      <form id="sumForm">
+        <label>First Number</label>
+        <input id="first_number" value="number" required/>
+        <label>Second Number</label>
+        <input id="second_number" value="number" required />
+        <button type="submit">sum</button>
+      </form>
+      <p>The result is:</p>
+      <p id="sum" style="font-weight: 500; font-size: 36px"></p>
+    </div>
+    <div>
+        <h4>Contact Us</h4>
+        <form id="contactForm">
+         <label>Email</label>
+         <input id="email_input" type="email" required/>
+         <label>message</label>
+         <textarea id="message_input" name="" ></textarea>
+         <button type="submit">submit</button>
+         
+        </form>
+        <p>Email is <span id="email"></span></p>
+        <p>message is <span id="message"></span></p>
+    </div>
+  </body>
+  <script src="./calc.js"></script>
+</html>
